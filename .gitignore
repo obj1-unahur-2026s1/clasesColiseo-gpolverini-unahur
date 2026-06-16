@@ -3,4 +3,14 @@
 .history
 
 # Wollok Log
+log
 *.log
+
+# Visual Studio Code
+.vscode
+
+# Kiro AI configuration
+.kiro
+
+# Dependencies
+node_modules
